@@ -63,19 +63,6 @@ TEI Tagging:
 * Spelling errors (“sp”)
 * Grammatical errors (“gr”)?
 
-
-
-Memoirs to Transcribe (notes by Ella):
-* Lewis Thorn (6 pages) 
-** Finished, just needs review of yellow highlights
-* Elizabeth Barker (7 pages)		
-** Finished, just needs review of yellow highlights
-* Peter Jacob Planta (30 pages)	
-** Finished
-* Samuel Tippet (18 pages)
-* George Francke (39 pages)
-* Anna Foster (20 pages)
-
 Notes from Paul Peucker:
 “You asked about standard id’s for Moravian archives. We use the following abbreviations:
 Moravian Archives, Bethlehem: MAB, MOARC (is our OCLC abbrevation)
