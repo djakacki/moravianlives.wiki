@@ -7,9 +7,9 @@ We're using the following nomenclature for organizing files:
 
 We'll organize each set of memoir facsimile pages in the following nested structure:
 
-MAB
--- [directory of individual memoir files] 
--- [directory of individual memoir files]  
-MAL 
--- [directory of individual memoir files] 
+MAB\
+\-- [directory of individual memoir files] 
+\-- [directory of individual memoir files]  
+\MAL 
+\-- [directory of individual memoir files] 
 etc.
