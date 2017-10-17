@@ -10,11 +10,11 @@ MySQL database from which the Moravian Lives API (http://moravianlives.org) draw
 - [datasource](#datasource)
 - [documentplaces](#documentplaces)
 - [documents](#documents)
-- [lebenslauf_original (the purpose of this table is unclear, unless it is a check against an original list from Herrnut)](#lebenslauf-original--the-purpose-of-this-table-is-unclear--unless-it-is-a-check-against-an-original-list-from-herrnut-)
-- [memoirs (could this be from the Bethlehem Archives? - all fields varchar)](#memoirs--could-this-be-from-the-bethlehem-archives----all-fields-varchar-)
+- [lebenslauf_original](#lebenslauf-original)
+- [memoirs](#memoirs)
 - [original_persons_bak](#original-persons-bak)
 - [original_places_bak](#original-places-bak)
-- [persondocuments (this is a sequential list with all fields apparently in order; perhaps dictated by document ID?)](#persondocuments--this-is-a-sequential-list-with-all-fields-apparently-in-order--perhaps-dictated-by-document-id--)
+- [persondocuments](#persondocuments)
 - [personplaces](#personplaces)
 - [persons](#persons)
 - [places](#places)
@@ -119,7 +119,8 @@ _(there are also tables in the existing database that run the WordPress instance
 * doc_text = text (looks like placeholder field)
 * docimages = text (looks like placeholder field)
 
-## lebenslauf_original (the purpose of this table is unclear, unless it is a check against an original list from Herrnut)
+## lebenslauf_original 
+_(the purpose of this table is unclear, unless it is a check against an original list from Herrnut)_
 _31 columns labeled "COL" - varchar but beneath those columns are listed_
 * id (appears to be shelfmark)
 * idnum (number)
@@ -153,7 +154,8 @@ _31 columns labeled "COL" - varchar but beneath those columns are listed_
 * remove
 * reference
 
-## memoirs (could this be from the Bethlehem Archives? - all fields varchar)
+## memoirs 
+_(could this be from the Bethlehem Archives? - all fields varchar)_
 * AutoID 
 * ReferenceNr
 * SourceCollection
@@ -223,7 +225,8 @@ _31 columns labeled "COL" - varchar but beneath those columns are listed_
 * google_location_type - varchar
 * google_name - varchar
 
-## persondocuments (this is a sequential list with all fields apparently in order; perhaps dictated by document ID?)
+## persondocuments 
+_(this is a sequential list with all fields apparently in order; perhaps dictated by document ID?)_
 * Table ID 
 * person ID
 * document ID
