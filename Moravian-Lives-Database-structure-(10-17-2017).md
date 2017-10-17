@@ -19,9 +19,6 @@ MySQL database from which the Moravian Lives API (http://moravianlives.org) draw
 - [persons](#persons)
 - [places](#places)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
-
 _(there are also tables in the existing database that run the WordPress instance for the Moravian Lives website)_
 
 # Tables by field
