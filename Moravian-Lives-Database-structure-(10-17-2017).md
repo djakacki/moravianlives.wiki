@@ -4,8 +4,8 @@
 MySQL database from which the Moravian Lives API (http://moravianlives.org) draws for information and visualization about Moravian people and places, predicated on references in lebenslaufe, memoirs, and obituaries. The database was originally compiled by Trausti Dagson in 2015 and has been augmented since that time by several contributors.
 
 # Tables (in alphabetical order):
-1. bak_20160429_persondocuments
-2. bak_20160429_personplaces
+1. [bak_20160429_persondocuments](#id-section1)
+2. [bak_20160429_personplaces] (#id-section2)
 3. bak_20160429_persons
 4. datasource
 5. documentplaces
@@ -21,7 +21,9 @@ MySQL database from which the Moravian Lives API (http://moravianlives.org) draw
 _(there are also tables in the existing database that run the WordPress instance for the Moravian Lives website)_
 
 # Tables by field
-* bak_201606429
+
+<div id='id-section1'/>
+## bak_201606429
 * table ID
 * person ID (from bak_20160429_persons table)
 * document ID (which table does this draw from?)
