@@ -4,25 +4,29 @@
 MySQL database from which the Moravian Lives API (http://moravianlives.org) draws for information and visualization about Moravian people and places, predicated on references in lebenslaufe, memoirs, and obituaries. The database was originally compiled by Trausti Dagson in 2015 and has been augmented since that time by several contributors.
 
 # Tables (in alphabetical order):
-1. [bak_20160429_persondocuments](#id-bak_20160429_persondocuments)
-2. [bak_20160429_personplaces] (#id-section2)
-3. bak_20160429_persons
-4. datasource
-5. documentplaces
-6. documents
-7. lebenslauf_original
-8. memoirs
-9. original_persons_bak
-10. persondocuments
-11. personplaces
-12. persons
-13. places
+- [bak_20160429_persondocuments](#bak-20160429-persondocuments)
+- [bak_20160429_personplaces](#bak-20160429-personplaces)
+- [bak_20160429_persons](#bak-20160429-persons)
+- [datasource](#datasource)
+- [documentplaces](#documentplaces)
+- [documents](#documents)
+- [lebenslauf_original (the purpose of this table is unclear, unless it is a check against an original list from Herrnut)](#lebenslauf-original--the-purpose-of-this-table-is-unclear--unless-it-is-a-check-against-an-original-list-from-herrnut-)
+- [memoirs (could this be from the Bethlehem Archives? - all fields varchar)](#memoirs--could-this-be-from-the-bethlehem-archives----all-fields-varchar-)
+- [original_persons_bak](#original-persons-bak)
+- [original_places_bak](#original-places-bak)
+- [persondocuments (this is a sequential list with all fields apparently in order; perhaps dictated by document ID?)](#persondocuments--this-is-a-sequential-list-with-all-fields-apparently-in-order--perhaps-dictated-by-document-id--)
+- [personplaces](#personplaces)
+- [persons](#persons)
+- [places](#places)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 
 _(there are also tables in the existing database that run the WordPress instance for the Moravian Lives website)_
 
 # Tables by field
 
-<div id='id-bak_20160429_persondocuments'/>
+## bak_20160429_persondocuments
 * table ID
 * person ID (from bak_20160429_persons table)
 * document ID (which table does this draw from?)
