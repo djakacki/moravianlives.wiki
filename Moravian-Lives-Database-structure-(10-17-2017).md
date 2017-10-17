@@ -23,7 +23,6 @@ _(there are also tables in the existing database that run the WordPress instance
 # Tables by field
 
 <div id='id-bak_20160429_persondocuments'/>
-## bak_20160429_persondocuments
 * table ID
 * person ID (from bak_20160429_persons table)
 * document ID (which table does this draw from?)
