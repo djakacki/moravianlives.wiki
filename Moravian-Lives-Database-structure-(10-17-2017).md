@@ -18,13 +18,13 @@ MySQL database from which the Moravian Lives API (http://moravianlives.org) draw
 * persons
 * places
 
-_(there are also tables in the existing database that run the WordPress instance for the Moravian Lives we_bsite)_
+_(there are also tables in the existing database that run the WordPress instance for the Moravian Lives website)_
 
 ## Tables by field
-* bak_201606429
-* table ID
-* person ID (from bak_20160429_persons table)
-* document ID (which table does this draw from?)
+* * bak_201606429
+* * table ID
+* * person ID (from bak_20160429_persons table)
+* * document ID (which table does this draw from?)
 
 ## bak_20160429_personplaces
 * table ID
