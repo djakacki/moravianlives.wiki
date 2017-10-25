@@ -1,3 +1,5 @@
+_Note: I am storing this page on the wiki, but will also add it as a file that can be edited and forked._
+
 We will need the following levels of geocode (noting that we will have to have a default lat/long for references to "England", "Antigua", "India", etc.
 
 1) Country (for references only to a country - modern)
