@@ -12,5 +12,4 @@ Text wrapper
 * When there are two pages shown in a facsimile, the left and right pages are separated by a `<pb />` (page break) tag.
 * Catchwords are indicated by <note type="catchword"> (it is not currently structured so that a paragraph can continue from page to page ... working on this.
 * Each page starts with a <head> section that includes the Page number and the Repository ID for that page, so that:
-`<head>Page # <seg ana="[Repo#]" />`
-`</head>`
+`<head>Page # <seg ana="[Repo#]" /></head>`
